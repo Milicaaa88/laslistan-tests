@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.behave/
+behave_out.txt
+.idea/
+*.egg-info/
